@@ -1,6 +1,4 @@
-# Hello Friends!
-
-Welcome to the heos-controller documentation.
+Hello Friends! Welcome to the Heos Controller documentation.
 
 To use this software you need to have Denon audio equipment that supports HEOS streaming network audio.
 
