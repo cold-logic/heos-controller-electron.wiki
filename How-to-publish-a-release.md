@@ -6,7 +6,7 @@ We use electron-builder to help us manage releases. This is their Recommended Gi
 
 3. Once you are done, publish the release. GitHub will tag the latest commit for you.
 
-    `yarn build --publish onTagOrDraft`
+    `pnpm run build --publish onTagOrDraft`
 
 The benefit of this workflow is that it allows you to always have the latest artifacts, and the release can be published once it is ready.
 
